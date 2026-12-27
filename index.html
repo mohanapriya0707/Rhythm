@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Don’t Call: a winter lyric video</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" width="1280" height="720" aria-label="Animated winter night scene"></canvas>
+<div class="controls">
+  <label>Song file <input type="file" id="song" accept="audio/*"></label>
+  <audio id="audio" controls></audio>
+  <textarea id="lyrics" rows="5" placeholder="Paste the lyrics here, one line per row"></textarea>
+  <button id="sync">Start timing lines</button>
+  <button id="record">Record video</button>
+  <button id="full">Full screen</button>
+  <p id="status">Choose your song, paste the lyrics, then start timing and press Space as each line begins.</p>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
